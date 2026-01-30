@@ -1,5 +1,8 @@
 > [!NOTE]
 > Empty cells are pending.
+
+Found in `quest` table.
+
 # Base
 | # | ID / Key | Official English | Japanese | Retranslation |
 | --- | ----- | --------------- | ------------------ | --- |
